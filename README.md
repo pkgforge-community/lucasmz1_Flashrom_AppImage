@@ -15,5 +15,7 @@
 3RD Erase the BIOS
 
 `sudo ./FlashRom-x86_64.AppImage --programmer ch341a_spi -c "W25Q64BV/W25Q64CV/W25Q64FV" -E`
+<h3>If you are looking for new builds please have a look in this repo also maintained by me: https://github.com/pkgforge-dev/Flashrom-AppImage<h3/>
+
 <h1>Telegram Group<h1/>
 <h1>https://t.me/appimagelucasmz1<h1/>
